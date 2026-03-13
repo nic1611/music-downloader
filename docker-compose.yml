@@ -1,0 +1,10 @@
+services:
+  music-downloader:
+    build: .
+    container_name: music_downloader
+    volumes:
+      # Mantemos apenas a pasta de saída para as músicas aparecerem no seu PC
+      - ./songs:/app/songs:Z
+    stdin_open: true
+    tty: true
+    restart: "no"
